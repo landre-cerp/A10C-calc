@@ -63,7 +63,6 @@ It helps pilots plan their missions with relatively accurate weight and balance,
 - **Language**: TypeScript
 - **State Management**: Pinia
 - **Internationalization**: Vue I18n
-- **Testing**: Cypress (E2E and Component)
 - **Build Tools**: Vite, ESBuild
 - **Deployment**: Electron (Desktop app)
 - **Styling**: SCSS with Quasar components
@@ -128,20 +127,6 @@ Format the code:
 
 ```bash
 npm run format
-```
-
-### Testing
-
-Run E2E tests:
-
-```bash
-npm run test:e2e
-```
-
-Run component tests:
-
-```bash
-npm run test:component
 ```
 
 ## 📱 Application Structure
@@ -217,7 +202,6 @@ The application uses several configuration files:
 - `quasar.config.js`: Quasar framework configuration
 - `tsconfig.json`: TypeScript compiler configuration
 - `eslint.config.js`: ESLint linting rules
-- `cypress.config.js`: Cypress testing configuration
 
 ## 📊 Performance Data
 
