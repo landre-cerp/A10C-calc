@@ -98,16 +98,4 @@ export default [
       },
     },
   },
-  {
-    files: ['**/*.cy.ts', '**/test/**/*.ts'],
-    languageOptions: {
-      globals: {
-        describe: 'readonly',
-        it: 'readonly',
-        cy: 'readonly',
-        context: 'readonly',
-        beforeEach: 'readonly',
-      },
-    },
-  },
 ];
